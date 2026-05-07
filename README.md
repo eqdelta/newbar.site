@@ -1,4 +1,4 @@
-# 🍻 New Bar
+# New Bar
 
 Sistema/site institucional desenvolvido para divulgação de bar, eventos, entretenimento e experiência digital para clientes.
 
